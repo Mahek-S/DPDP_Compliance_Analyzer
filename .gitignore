@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+dataset/OPP-115_v1_0.zip

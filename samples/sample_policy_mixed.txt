@@ -1,0 +1,9 @@
+This privacy notice explains the categories of personal data we collect when you create an account, place an order, or contact support. We use this data to provide our services, process transactions, respond to service requests, and improve platform reliability.
+
+We ask for consent before sending marketing communications, and users may opt out by using the unsubscribe link or by writing to our support team. We collect information that is reasonably necessary for these purposes, although some profile details are optional.
+
+Users may log in to review and update account information. We take reasonable steps to keep data accurate, but some correction requests may require manual verification.
+
+We use encryption, access controls, and internal monitoring to protect personal data from unauthorised access. Where we rely on service providers, they are expected to follow our confidentiality and security requirements.
+
+We keep account and transaction records for as long as necessary for service delivery, fraud prevention, and compliance obligations. This notice does not yet describe detailed deletion timelines, grievance escalation procedures, or special controls for children's data.

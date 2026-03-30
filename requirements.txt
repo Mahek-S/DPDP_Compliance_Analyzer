@@ -1,0 +1,13 @@
+streamlit
+torch
+sentence-transformers
+plotly
+pandas
+pathlib
+wordcloud
+matplotlib
+altair
+numpy
+nltk>=3.8.1
+pytest
+reportlab

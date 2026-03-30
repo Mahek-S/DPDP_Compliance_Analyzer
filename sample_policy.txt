@@ -1,0 +1,257 @@
+Test 1:
+This privacy notice explains how Example India Services Private Limited collects, uses, stores, and erases digital personal data when you use our website, mobile application, and customer support channels. We collect personal data such as your name, mobile number, email address, delivery address, account identifiers, payment references, and support history so that we can create and manage your account, deliver our services, process payments, respond to support queries, prevent fraud, and comply with applicable law.
+
+We only collect personal data that is necessary for the purposes described in this notice, and we clearly identify optional fields wherever extra information is requested. If you give consent for marketing communications, you may withdraw that consent at any time through your account settings, the unsubscribe link in our emails, or by writing to our grievance contact below.
+
+You may access, review, update, or correct your account information through your profile controls or by contacting us. We retain personal data only for as long as it is necessary for the stated purposes, and when retention is no longer required, we delete or anonymise the relevant data.
+
+We implement reasonable security safeguards including encryption in transit, role-based access controls, secure credential management, and incident response procedures. If our services are offered to children, we use age-gating controls and seek verifiable consent from a parent or lawful guardian before processing personal data where required.
+
+If you have any grievance, complaint, or question regarding this notice or the processing of your personal data, you may contact our grievance redressal officer at privacy@example.in. We review complaints and resolve them through documented escalation procedures.
+
+
+
+Test 2:
+We collect personal data such as name, email, phone number, and transaction details to provide our services and improve customer support. We use this information for account creation, payment processing, analytics, and fraud prevention.
+
+Users may unsubscribe from marketing emails at any time. We use encryption and access controls to protect stored information. We may share limited information with service providers who support our operations.
+
+We retain records for business and legal purposes. Users can contact support if they wish to update account details.
+
+
+
+Test 3:
+We may collect information when you use our services. This information helps us operate our platform, improve user experience, and communicate with customers.
+
+We may share information with partners and vendors when needed. We keep information for business purposes and may update this policy from time to time. For questions, contact support.
+
+
+
+
+Test 4:
+We provide this privacy notice to explain what personal data we collect and why we process it. We collect only the information necessary to create accounts, deliver services, and respond to customer requests.
+
+Where consent is required, we ask for it clearly and allow users to withdraw consent through account settings or by emailing our privacy team. Users may review, correct, and update their information at any time.
+
+If the service is used by children, we apply age checks and obtain verifiable parental consent before processing personal data. We do not allow behavioural tracking of children.
+
+We use encryption, access restrictions, and monitoring to protect personal data. We retain information only as long as necessary and delete it when it is no longer required.
+
+
+
+Test 5:
+Privacy Policy – Abc Digital Services Pvt. Ltd.
+
+We collect personal data such as name, email address, and phone number for the purpose of account creation, service delivery, and customer support.
+
+We obtain explicit consent from users at the time of registration through a clear opt-in mechanism. Users may withdraw their consent at any time by accessing the "Privacy Settings" dashboard or clicking the "Delete My Account" option.
+
+We process children's data only after obtaining verifiable parental consent. Our platform does not knowingly track or target advertisements toward minors.
+
+We retain personal data only for as long as necessary to fulfill the stated purpose or as required by applicable law. Data is deleted within 30 days of account deletion.
+
+We implement reasonable security safeguards including encryption, secure servers, and access control mechanisms.
+
+We do not transfer personal data outside India without ensuring adequate safeguards.
+
+Grievance Officer:
+Name: Rajesh Kumar
+Email: grievance@abc.com
+Address: New Delhi, India
+
+For any concerns, users may contact our Grievance Officer.
+
+
+Test 6:
+Privacy Policy – QuickApp
+
+We may collect any information we deem necessary to improve our services.
+
+By using our app, you automatically agree to all data practices.
+
+Users who wish to stop using our services may email us. We may or may not process such requests.
+
+We may retain user data indefinitely.
+
+We may share user data with third parties and partners globally.
+
+We are not responsible for any misuse of data.
+
+For issues, contact support.
+
+
+
+Test 7:(Children)
+Privacy Policy – FunZone Gaming
+
+We collect user data including age, preferences, and behavior to personalize gaming experience.
+
+Our platform is designed for users of all ages, including children.
+
+We use behavioral tracking and targeted advertisements for all users.
+
+Consent is assumed upon use of the platform.
+
+Users may contact us via email for account deletion.
+
+We retain data for analytics and marketing purposes.
+
+
+
+Test 8:
+Privacy Policy – XYZ India
+
+We collect personal data such as name, contact number, and address to process orders and deliveries.
+
+Users provide consent during checkout.
+
+Users may request deletion of their data by emailing support@shopease.com.
+
+We retain data for as long as required for legal and operational purposes.
+
+We use industry-standard security measures.
+
+We may share data with logistics partners.
+
+Grievance Officer:
+Email: support@XYZ.com
+
+
+Test 9:
+This privacy notice explains how Example India Services Private Limited collects, uses, stores, shares, and erases digital personal data when you use our website, mobile application, and customer support channels. We collect personal data such as your name, mobile number, email address, postal address, account identifiers, transaction references, and support history so that we can create and manage your account, deliver services, process payments, provide customer support, prevent fraud, maintain security, and comply with legal obligations. We explain the purpose of each category of personal data in this notice and make the notice available to users before or at the time of collection.
+
+Where consent is required, we obtain clear and affirmative consent before processing personal data, and users may withdraw consent at any time through account settings, the unsubscribe link in our emails, or by contacting our privacy and grievance team. Withdrawal of consent is recorded and processed within a reasonable time, and the affected processing activity is stopped unless another valid legal basis applies.
+
+We collect only the personal data that is necessary, relevant, and proportionate for the stated purposes, and we clearly identify optional information wherever additional data is requested. We do not collect excessive personal data beyond what is required for service delivery, account administration, fraud prevention, security, and compliance.
+
+Users may access, review, correct, update, or request erasure of their personal data through their account dashboard or by contacting us. We take reasonable steps to maintain the accuracy of personal data and allow users to rectify incomplete or inaccurate information without unnecessary delay.
+
+We retain personal data only for as long as necessary for the stated purposes, for contractual and legal retention obligations, for fraud prevention, and for dispute resolution. When retention is no longer required, we securely delete, erase, or anonymise the relevant data according to our documented retention schedule.
+
+We implement reasonable security safeguards including encryption in transit and at rest, role-based access controls, secure credential management, logging and monitoring, periodic security reviews, and incident response procedures designed to prevent unauthorised access, alteration, disclosure, loss, or misuse of personal data. We also assess our service providers and require them by contract to protect personal data and process it only for authorised purposes.
+
+If our services are offered to children, we apply age-gating measures, seek verifiable consent from a parent or lawful guardian before processing a child’s personal data where required, and avoid tracking, behavioural monitoring, or targeted advertising directed at children in violation of applicable law.
+
+If you have any grievance, complaint, or question regarding this privacy notice or our processing of personal data, you may contact our Grievance Redressal Officer at privacy@example.in or through the contact details listed in this notice. We acknowledge complaints, investigate them, provide a response within a reasonable period, and maintain an escalation process for unresolved matters.
+
+We maintain accountability for compliance through internal privacy governance, responsible officers, periodic reviews, staff awareness measures, audit support, and oversight of processors, vendors, and service providers that handle personal data on our behalf.
+
+
+
+Test 10:
+Privacy Notice
+
+This privacy notice explains how Example India Services Private Limited collects, uses, stores, shares, and erases digital personal data when you use our website, mobile application, and customer support channels. We collect personal data such as your name, mobile number, email address, postal address, account identifiers, transaction references, and support history so that we can create and manage your account, deliver services, process payments, provide customer support, prevent fraud, maintain security, and comply with legal obligations. We clearly explain the purpose of processing and provide this notice before or at the time of collection.
+
+Where consent is required, we obtain clear and affirmative consent before collecting or processing personal data. You may withdraw consent at any time through account settings, the unsubscribe link in our emails, or by contacting us through the channels listed in this notice. When a valid withdrawal request is received, we stop the relevant processing within a reasonable time unless another legal basis applies.
+
+We collect only the personal data that is necessary, relevant, and limited to the stated purposes. We identify optional fields separately and do not collect excessive personal data beyond what is required for account administration, service delivery, support, fraud prevention, analytics, billing, and security.
+
+You may access, review, correct, rectify, update, or edit your personal data through your profile settings or by contacting us. We take reasonable steps to keep personal data accurate, complete, and up to date, and we provide a process for correction where information is inaccurate or incomplete.
+
+We retain personal data only for as long as necessary for the stated purposes, contractual commitments, legal obligations, fraud prevention, and dispute resolution. We maintain a documented retention period and retention schedule for relevant records. When personal data is no longer needed, or when the purpose is complete and retention is no longer required, we securely delete, erase, or remove the relevant personal data.
+
+We implement reasonable security safeguards including encryption in transit and at rest, access control, secure systems, role-based permissions, logging, monitoring, and incident response processes designed to protect personal data against unauthorised access, disclosure, alteration, loss, or misuse. In the event of a breach or security incident, we follow internal escalation and response procedures.
+
+If you have any grievance, complaint, or concern regarding this privacy notice or the processing of your personal data, you may contact our Grievance Redressal Officer at privacy@example.in. We acknowledge complaints, investigate them, provide a response within a reasonable period, and offer escalation support to resolve unresolved concerns.
+
+If our services are offered to a child, children, or minor users, we apply age verification or age gate controls and seek verifiable consent from a parent or guardian before processing the personal data of children where required. We do not permit tracking or behavioural monitoring of children in violation of applicable law.
+
+We remain accountable and responsible for privacy compliance through internal governance measures, designated officers, periodic review, audit support, and management of processors, vendors, service providers, and third parties that process personal data on our behalf.
+
+
+
+
+Test 11:(PhonePe)
+We may collect your Personal Information when you use our services or Platform or otherwise interact with us during the course of our relationship. We collect Personal Information which is relevant and absolutely necessary for providing the services requested by you and to continually improve the PhonePe Platform.
+
+Personal and Sensitive Personal Information collected, as applicable, includes, but are not limited to: 
+
+name, age, gender, photo, address, phone number, e-mail id, and any other details when you create an account with us, your contacts,  nominee details
+KYC-related information such as PAN, income details, your business-related information, videos or other online/ offline verification documents as mandated by relevant regulatory authorities.
+Aadhaar information including Aadhaar number or Virtual ID for the purposes of e-KYC authentication with the Unique Identification Authority of India (UIDAI). Note that submission of Aadhaar information is not mandatory and there are alternatives to submission of identity information (e.g., Voter ID, DL)
+OTP sent to you by your bank, NSDL or PhonePe
+balance including broker ledger balance or margins, transaction history and value, bank account details, wallet balance, investment details and transactions, income range, expense range, investment goals, service or transaction related communication, order details, service fulfilment details, part of your card details for smooth transaction using PhonePe or any of the services
+your device details such as device identifier, internet bandwidth, mobile device model, browser plug-ins, and cookies or similar technologies that may identify your browser/PhonePe Applications and plug-ins, and time spent, IP address and location
+your Short Messaging Service (SMS(es)) that are stored on your device for the purposes of, including but not limited to, registering you and your device for payments or investment services, OTPs for logins and payments, enhancing your security, bill payments and recharge reminders, and any other legitimate uses with your explicit consent
+your health and lifestyle-related information, including your physical activity, when you opt for health-tracking services
+video, photo, audio, and location, based on your explicit consent through your app permissions (camera, microphone, location) when you opt for a product whose core functionality can be delivered only after accessing your app permissions, or where access is as per regulatory requirements, e.g., video-based KYC, self-inspection of your vehicle, and onboarding
+Information may be collected at various stages of your usage of the PhonePe Platform such as:
+
+visiting PhonePe Platform
+registering on PhonePe Platform as an “user” or “merchant” or any other relationship that may be governed by terms and conditions listed on PhonePe Platform
+creating your PhonePe user account. Your associated profile information, including but not limited to name, email id, other profile details as may be provided by you, will be common across PhonePe apps
+transacting or attempting to transact on PhonePe Platform
+accessing links, e-mails, chat conversations, feedbacks, notifications sent or owned by PhonePe Platform and if you opt to participate in our occasional surveys
+otherwise dealing with any of the PhonePe Entities/Subsidiaries
+while applying for career opportunities with PhonePe or when onboarding with PhonePe for employment purposes
+We and our service providers or business partners may also collect your Personal Information from third parties or information made publicly available, as applicable, including but not limited to:
+
+financial history and other information for the purpose of providing you PhonePe services, verifying and authenticating an investment transaction request you place with us to prevent suspicious transactions, or to comply with court judgements and bankruptcies, from credit reference and fraud prevention agencies. 
+vehicle-related information
+your resume, your past employment and educational qualification for background checks and verifications, through online or offline databases that are otherwise legitimately obtained in case you apply for employment opportunities with PhonePe
+your demographic and photo information including but not limited to Aadhaar number, address, gender, and date of birth as a response received from UIDAI upon successful Aadhaar e-KYC.
+PhonePe may process your Personal Information for the following purposes:
+
+creation of your account and verification of your identity and access privileges
+provide you access to the products and services being offered by us, merchants, non-banking financial companies, PhonePe entities, subsidiaries, sellers, logistic partners, or business partners
+fulfill your service request
+to conduct the KYC compliance process as a mandatory prerequisite as per the requirements of various regulatory bodies, including UIDAI under the Aadhaar Act and its Regulations
+to validate, process and/or share your KYC information, nominee details with other intermediaries, Regulated Entities (REs), non-banking financial companies, or AMCs, or financial institutions, or with any other service providers as may be required
+to process payments on your behalf and on your instructions; communicate with you for your queries, transactions, and/or any other regulatory requirement, etc.
+to facilitate the offer of services and enable communications to you by WealthBasket curators for purchase and sale transactions of Wealthbaskets by you
+to authenticate a transaction request; validate a standing instruction for a Systematic Investment Plan or confirm a payment made via the services
+enhancing your user experience in various processes/submission of applications/availment of product/service offerings by analysing user behaviour on an aggregated basis
+simplifying and enabling your user journey, where applicable, using data we may have about you
+to monitor and review products/services from time to time; customize the services to make your experience safer and easier, and conducting audits
+to allow third parties to contact you for products and services availed/requested by you on or via the PhonePe Platform or third-party links
+to carry out credit checks and risk analysis, screenings or due diligence checks as lawfully required by us and detect and protect us against error, fraud, money laundering and other criminal activity 
+enforce our terms and conditions
+to inform you about online and offline offers, products, services, and updates; customizing and improving your experience by marketing, presenting advertising, and offering tailored products and offers
+to resolve disputes; troubleshoot problems; technical support and fixing bugs; help promote a safe service
+training our representatives and agents for ensuring quality of support/advice provided during your interactions with us
+to identify security breaches and attacks; investigating, preventing, and taking action on illegal or suspected fraud or money laundering activities and conducting forensic audits as part of internal or external audit or investigation by PhonePe or government agencies located within India or outside the Indian jurisdiction
+to meet legal obligations
+While we may also process your Personal Information for other legitimate business cases, we ensure to take appropriate steps to minimize the processing to the extent possible, making it less intrusive to your privacy.
+
+Please note that when providing you with account aggregator services, we do not store, use, process, or have access to any financial information that you choose to transmit under our services.
+Your Personal Information is shared as allowed under applicable laws, after following due diligence and in line with the purposes set out in this Policy.
+
+We may share your Personal Information with different categories of recipients such as business partners, service providers, sellers, logistic partners,  merchants, Wealthbasket curators, PhonePe entities/subsidiaries, legally recognized authorities, regulatory bodies, governmental authorities, financial institutions, credit bureaus, non-banking financial companies, internal teams such as marketing, security, investigation team, etc.   
+
+Personal Information will be shared, as applicable, on need-to-know basis, for the following purposes, including but not limited to:
+
+for enabling the provision of the products/services availed by you and facilitating the services between you and the service provider, business partners, sellers, logistic partners, as requested
+provide you access to the products and services being offered by PhonePe, merchants, financial institutions, sellers, or business partners
+for the Aadhaar authentication process by submitting Aadhaar information to Central Identities Data Repository (CIDR) and National Securities Depository Limited (NSDL)
+for complying with applicable laws as well as meeting the Know Your Customer (KYC) requirements as mandated by various regulatory bodies, whose regulated service/product you opt through our services/Platforms
+for completing a payment transaction initiated by you on a merchant site, where based on your instructions, the merchant requests to fetch your Personal Information from us
+for the purpose of processing your financial product subscription requests placed with us and ensuring that these requests reach the relevant financial institution whose service/product you have opted for
+for enabling your lending journey including KYC and onboarding by sharing information with authorized financial institutions, including banks, non-banking financial institutions, and credit bureaus, with whom we partner to offer you credit and loan-related products and services. We may also share your information with third parties under contract who assist us with our business operations, including enabling your KYC process, eligibility checks, collection services, and storage of such information, as required by our lending partners
+if it is required by financial institutions to verify, mitigate, or prevent fraud or to manage risk or recover funds in accordance with applicable laws/regulations
+for services related to communication, marketing, data and information storage, transmission, security, analytics, fraud detection, risk assessment and research
+enforce our Terms or Privacy Policy;
+respond to claims that an advertisement, posting, or other content violates the rights of a third party; or protect the rights, property or personal safety of our users or the general public
+if required to do so by law or in good faith where we believe that such disclosure is reasonably necessary to respond to subpoenas, court orders, or other legal process
+if requested by government authorities for government initiatives and benefits
+for grievance redressal and resolution of disputes
+with the internal investigation department within PhonePe or agencies appointed by PhonePe for investigation purposes located within or outside the Indian jurisdiction
+should we (or our assets) plan to merge with, or be acquired by any business entity, or re-organization, amalgamation, restructuring of our business then with such other business entity
+While the information is shared with third parties as per purposes set out in this Policy, processing of your Personal Information is governed by their policies. PhonePe ensures stricter or no less stringent privacy protection obligations are cast on these third-parties, wherever applicable and to the extent possible. However, PhonePe may share Personal Information with third-parties such as legally recognized authorities, regulatory bodies, governmental authorities, and financial institutions as per purposes set out in this Policy or as per applicable laws. We do not accept any responsibility or liability for usage of your Personal Information by these third parties or their policies.
+
+We process your Personal Information with consent. By using the PhonePe Platform or services and/or by providing your Personal Information, you consent to the processing of your Personal Information by PhonePe in accordance with this Privacy Policy. If you disclose to us any Personal Information relating to other people, you represent that you have the authority to do so and permit us to use the information in accordance with this Privacy Policy. Further, you agree and authorize PhonePe to communicate with you via channels like Phone calls and E-mail for the purposes set out in this policy, irrespective of your registration with any authorized DND registries.
+We provide all users with the opportunity to opt-out of receiving any of our services or non-essential (promotional, marketing-related) communications from us, after setting up an account. If you want to remove your contact information from all our lists and newsletters or discontinue any of our services, please click on the unsubscribe button on the emailers.
+
+In case you receive a call for any specific PhonePe product/service you may opt-out from such calls by informing PhonePe’s representative during the call.
+
+You can access and review your Personal Information shared by you by placing a request with us. In addition, you may at any time revoke consent given to us to store your e-KYC information, collected as part of the Aadhaar-based e-KYC process. Upon such revocation, you may lose access to services that were availed on the basis of the consent provided. In some cases, we may continue to retain your information as per the ‘Storage and Retention’ section of this Policy. To raise any of the above requests, you may write to us using the contact information provided under the ‘Contact Us’ section of this Policy.
+
+In case you wish to delete your account or Personal Information, please use the ‘Help’ section of the PhonePe Platform. However, retention of your Personal Information will be subject to applicable laws.
+
+For the above requests, PhonePe may need to request specific information from you to confirm your identity and ensure authentication. This is a security measure to ensure that Personal Information is not disclosed to any person who does not have a right to receive it or is not incorrectly modified or deleted.
+
+In cases where you need any further information specific to the product/ services that you are availing, we request you to read through the Terms and Conditions specific to the product/service which is easily accessible through the PhonePe Platform. For seeking any further information on the same, you can write to us at the details mentioned in the ‘Contact Us’ section of this Policy.
+
+We do not knowingly solicit or collect Personal Information from children under the age of 18 and use of our Platform is available only to persons who can form a legally binding contract under the Indian Contract Act, 1872. If you are under the age of 18 years then you must use the Platform or services under the supervision of your parent, legal guardian, or any responsible adult.
+
+
